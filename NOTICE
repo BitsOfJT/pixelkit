@@ -1,0 +1,11 @@
+pixelkit — private, internal. Not for redistribution.
+
+Third-party components and concepts referenced:
+
+- ply2d — MIT Licence, © Daniel White (github.com/danielwh2/ply2d, sprite-stacking.dev).
+  Zero-WebGL 2.5D pixel-art renderer, importers and engine adapters.
+- sprite-stacking agent skill (bundled with ply2d, `skills/sprite-stacking/`) — MIT Licence.
+  Four-view visual-hull carving (views_to_slices.py), articulated rig tooling, viewer.
+- Godot Engine — MIT Licence (runtime target for the Godot adapter path).
+
+All original game art, canon, names and designs remain the property of their author.

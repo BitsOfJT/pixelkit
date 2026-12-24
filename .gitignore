@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+._*
+dist/
+build/
+*.log
+.env
+.env.*
+.pnpm-store/
+*.tsbuildinfo
+__pycache__/
+*.pyc
