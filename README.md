@@ -87,6 +87,8 @@ Install/use:
 
 - [`docs/BUILD-PLAYBOOK.md`](docs/BUILD-PLAYBOOK.md) — step-by-step instructions from idea to signed-off asset to playable scene.
 - [`docs/STYLE-GUIDE.md`](docs/STYLE-GUIDE.md) — the vocabulary: hi-bit, sprite stack, voxel, HD-2D, 2.5D, projection, and how to choose per asset class.
+- [`docs/TINY-GAMES.md`](docs/TINY-GAMES.md) — tiny games as the kit's proving ground: hard scope caps, the 3-gate tiny lane, the starter set (`hello-pack`, `arcade-1`, `cozy-1`) and graduation rules.
+- [`docs/ANIMATION.md`](docs/ANIMATION.md) — the animation lane (Phase 2.5): motion by technique, keys-first frame animation with Gates A/B, frame budgets, and the scripts/assertions that lock palette, pivot and baseline.
 
 ## Licence
 
