@@ -1,8 +1,15 @@
 # scripts/ — scaffolding and release helpers
 
-**Status at v0.0.1: empty.**
+## Install the skills on this machine
 
-Planned:
+```bash
+./scripts/install-skills.sh                 # copies skills/ → ~/.agents/skills/
+./scripts/install-skills.sh ~/Desktop/my-game   # also into <project>/.agents/skills/
+```
+
+Re-run after editing anything under `skills/`.
+
+Planned (not built yet):
 - `create-game` — runs the onboarding interview, creates the game folder/repo, adds this repo as a
   submodule pinned to the latest tag, writes the pack skeleton, copies `skills/` into the game,
   prepares the first empty benchmark room.
