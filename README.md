@@ -78,7 +78,10 @@ All four skills live in `skills/<name>/SKILL.md` with `references/` and `assets/
 Install/use:
 - Per project: copy or symlink `skills/` into the game repo's `.agents/skills/` (OpenCode, Codex, Cursor read this; Claude Code uses `.claude/skills/`).
 - User-level: copy into `~/.agents/skills/` or `~/.claude/skills/`.
+- **This machine:** `./scripts/install-skills.sh` — copies `skills/` to `~/.agents/skills/` and the OpenCode slash-command wrappers to `~/.config/opencode/command/`; pass a project dir to also install into `<project>/.agents/skills/`.
 - Via installer (once the repo is reachable with your Git credentials): `npx skills add BitsOfJT/pixelkit`, or clone it and run `npx skills add ./pixelkit`.
+
+**OpenCode slash commands** (`commands/<name>.md`, installed by the script): `/new-game`, `/build-playbook`, `/art-pipeline`, `/ship-check`. Each one loads its skill. Note: skills are not slash commands by themselves — the command wrapper is what makes them show up in the `/` menu.
 
 ## Docs
 
